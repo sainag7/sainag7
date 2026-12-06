@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-label="Contribution activity graph">
+<style>text{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif}</style>
+<rect width="840" height="300" rx="6" fill="#0D1117"/>
+<defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7AA2FF" stop-opacity="0.35"/><stop offset="1" stop-color="#7AA2FF" stop-opacity="0"/></linearGradient></defs>
+<text x="50" y="32" fill="#C084FC" font-size="18" font-weight="600">Contribution activity</text>
+<text x="815" y="32" fill="#8B949E" font-size="13" text-anchor="end">108 contributions in the last 31 days</text>
+<line x1="50" y1="60.0" x2="815" y2="60.0" stroke="#21262D"/><text x="40" y="64.0" fill="#8B949E" font-size="11" text-anchor="end">40</text>
+<line x1="50" y1="108.8" x2="815" y2="108.8" stroke="#21262D"/><text x="40" y="112.8" fill="#8B949E" font-size="11" text-anchor="end">30</text>
+<line x1="50" y1="157.5" x2="815" y2="157.5" stroke="#21262D"/><text x="40" y="161.5" fill="#8B949E" font-size="11" text-anchor="end">20</text>
+<line x1="50" y1="206.2" x2="815" y2="206.2" stroke="#21262D"/><text x="40" y="210.2" fill="#8B949E" font-size="11" text-anchor="end">10</text>
+<line x1="50" y1="255.0" x2="815" y2="255.0" stroke="#21262D"/><text x="40" y="259.0" fill="#8B949E" font-size="11" text-anchor="end">0</text>
+<text x="50.0" y="277" fill="#8B949E" font-size="11" text-anchor="middle">Nov 6</text>
+<text x="177.5" y="277" fill="#8B949E" font-size="11" text-anchor="middle">Nov 11</text>
+<text x="305.0" y="277" fill="#8B949E" font-size="11" text-anchor="middle">Nov 16</text>
+<text x="432.5" y="277" fill="#8B949E" font-size="11" text-anchor="middle">Nov 21</text>
+<text x="560.0" y="277" fill="#8B949E" font-size="11" text-anchor="middle">Nov 26</text>
+<text x="687.5" y="277" fill="#8B949E" font-size="11" text-anchor="middle">Dec 1</text>
+<text x="815.0" y="277" fill="#8B949E" font-size="11" text-anchor="middle">Dec 6</text>
+<polygon points="50,255 50.0,255.0 75.5,255.0 101.0,250.1 126.5,250.1 152.0,235.5 177.5,255.0 203.0,255.0 228.5,255.0 254.0,255.0 279.5,255.0 305.0,245.2 330.5,133.1 356.0,84.4 381.5,186.8 407.0,255.0 432.5,255.0 458.0,255.0 483.5,255.0 509.0,255.0 534.5,255.0 560.0,255.0 585.5,255.0 611.0,255.0 636.5,255.0 662.0,225.8 687.5,255.0 713.0,250.1 738.5,255.0 764.0,167.2 789.5,250.1 815.0,255.0 815.0,255" fill="url(#area)"/>
+<polyline points="50.0,255.0 75.5,255.0 101.0,250.1 126.5,250.1 152.0,235.5 177.5,255.0 203.0,255.0 228.5,255.0 254.0,255.0 279.5,255.0 305.0,245.2 330.5,133.1 356.0,84.4 381.5,186.8 407.0,255.0 432.5,255.0 458.0,255.0 483.5,255.0 509.0,255.0 534.5,255.0 560.0,255.0 585.5,255.0 611.0,255.0 636.5,255.0 662.0,225.8 687.5,255.0 713.0,250.1 738.5,255.0 764.0,167.2 789.5,250.1 815.0,255.0" fill="none" stroke="#7AA2FF" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="50.0" cy="255.0" r="3.5" fill="#C084FC"><title>2026-11-06: 0</title></circle>
+<circle cx="75.5" cy="255.0" r="3.5" fill="#C084FC"><title>2026-11-07: 0</title></circle>
+<circle cx="101.0" cy="250.1" r="3.5" fill="#C084FC"><title>2026-11-08: 1</title></circle>
+<circle cx="126.5" cy="250.1" r="3.5" fill="#C084FC"><title>2026-11-09: 1</title></circle>
+<circle cx="152.0" cy="235.5" r="3.5" fill="#C084FC"><title>2026-11-10: 4</title></circle>
+<circle cx="177.5" cy="255.0" r="3.5" fill="#C084FC"><title>2026-11-11: 0</title></circle>
+<circle cx="203.0" cy="255.0" r="3.5" fill="#C084FC"><title>2026-11-12: 0</title></circle>
+<circle cx="228.5" cy="255.0" r="3.5" fill="#C084FC"><title>2026-11-13: 0</title></circle>
+<circle cx="254.0" cy="255.0" r="3.5" fill="#C084FC"><title>2026-11-14: 0</title></circle>
+<circle cx="279.5" cy="255.0" r="3.5" fill="#C084FC"><title>2026-11-15: 0</title></circle>
+<circle cx="305.0" cy="245.2" r="3.5" fill="#C084FC"><title>2026-11-16: 2</title></circle>
+<circle cx="330.5" cy="133.1" r="3.5" fill="#C084FC"><title>2026-11-17: 25</title></circle>
+<circle cx="356.0" cy="84.4" r="3.5" fill="#C084FC"><title>2026-11-18: 35</title></circle>
+<circle cx="381.5" cy="186.8" r="3.5" fill="#C084FC"><title>2026-11-19: 14</title></circle>
+<circle cx="407.0" cy="255.0" r="3.5" fill="#C084FC"><title>2026-11-20: 0</title></circle>
+<circle cx="432.5" cy="255.0" r="3.5" fill="#C084FC"><title>2026-11-21: 0</title></circle>
+<circle cx="458.0" cy="255.0" r="3.5" fill="#C084FC"><title>2026-11-22: 0</title></circle>
+<circle cx="483.5" cy="255.0" r="3.5" fill="#C084FC"><title>2026-11-23: 0</title></circle>
+<circle cx="509.0" cy="255.0" r="3.5" fill="#C084FC"><title>2026-11-24: 0</title></circle>
+<circle cx="534.5" cy="255.0" r="3.5" fill="#C084FC"><title>2026-11-25: 0</title></circle>
+<circle cx="560.0" cy="255.0" r="3.5" fill="#C084FC"><title>2026-11-26: 0</title></circle>
+<circle cx="585.5" cy="255.0" r="3.5" fill="#C084FC"><title>2026-11-27: 0</title></circle>
+<circle cx="611.0" cy="255.0" r="3.5" fill="#C084FC"><title>2026-11-28: 0</title></circle>
+<circle cx="636.5" cy="255.0" r="3.5" fill="#C084FC"><title>2026-11-29: 0</title></circle>
+<circle cx="662.0" cy="225.8" r="3.5" fill="#C084FC"><title>2026-11-30: 6</title></circle>
+<circle cx="687.5" cy="255.0" r="3.5" fill="#C084FC"><title>2026-12-01: 0</title></circle>
+<circle cx="713.0" cy="250.1" r="3.5" fill="#C084FC"><title>2026-12-02: 1</title></circle>
+<circle cx="738.5" cy="255.0" r="3.5" fill="#C084FC"><title>2026-12-03: 0</title></circle>
+<circle cx="764.0" cy="167.2" r="3.5" fill="#C084FC"><title>2026-12-04: 18</title></circle>
+<circle cx="789.5" cy="250.1" r="3.5" fill="#C084FC"><title>2026-12-05: 1</title></circle>
+<circle cx="815.0" cy="255.0" r="3.5" fill="#C084FC"><title>2026-12-06: 0</title></circle>
+</svg>

@@ -158,14 +158,14 @@ Interactive rocket simulation and engineering-focused modeling.
 
 ## GitHub stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=sainag7&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=C9D1D9&icon_color=7AA2FF" alt="GitHub stats" />
+<img src="./assets/stats.svg" alt="GitHub stats" />
 
 </td>
 <td width="50%" valign="top">
 
 ## Most used languages
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sainag7&layout=compact&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=C9D1D9" alt="Top languages" />
+<img src="./assets/top-langs.svg" alt="Top languages" />
 
 </td>
 </tr>
@@ -173,7 +173,7 @@ Interactive rocket simulation and engineering-focused modeling.
 
 ## Contributions
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sainag7&bg_color=0d1117&color=c9d1d9&line=7aa2ff&point=c084fc&area=true&hide_border=true" alt="Contribution graph" />
+<img src="./assets/activity-graph.svg" alt="Contribution graph" />
 
 ---
 
